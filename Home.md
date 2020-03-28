@@ -1,3 +1,21 @@
-Bienvenue sur le wiki de GBE3D !
+# Bienvenue sur le wiki de GBE3D !
 
-Aide à venir prochainement.
+Ce wiki est l'aide officielle de la librairie GBE3D pour Delphi.
+
+## Qu'est ce que GBE3D ?
+Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle et en cours de développement et sera donc complétée et améliorée au fil du temps.
+
+## Sommaire
+* Installation
+* Utilisation
+* TGBECubemap
+* TGBEGrass
+* TGBEHeightmap
+* TGBEViewport3D
+
+## Remerciements
+Je vous remercie d'utiliser mes composants. N'hésitez pas, si vous le souhaitez, à participer au développement de cette suite de composants !
+
+## L'auteur
+Grégory Bersegeay MVP Embarcadero Delphi France.
+
