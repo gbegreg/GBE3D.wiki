@@ -11,7 +11,7 @@ Le **TGBECubemap** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/R
 Comme pour tous les composants 3D, vous pouvez placer le composant comme vous le souhaitez via sa propriété **Position**. De même pour le tailler via sa propriété **Scale**.<br><br> 
 Pour lui appliquer une texture, il faudra, comme d'habitude, passer par sa propriété **MaterialSource**.
 
-En revanche, l'image de la texture devra avoir une certaine structure. En effet, celle ci devra être composée de 12 vignettes (4 vignettes par ligne sur 3 lignes).<br>
+En revanche, l'image de la texture devra avoir une certaine structure. En effet, celle ci devra être composée de 12 vignettes (4 vignettes par ligne sur 3 lignes).<br><br>
 Exemple :<br>
 ![Texture cubemap exemple](http://gbesoft.fr/github/textureCubemap.png)<br>
 Les parties en noir ne seront pas utilisées. Il reste donc bien les 6 vignettes qui seront appliquées aux 6 faces de notre cube.
