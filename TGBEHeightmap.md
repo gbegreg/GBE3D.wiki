@@ -29,6 +29,11 @@ Attention : plus il y aura de mailles, plus l'objet 3D sera précis mais plus il
 
 * **UseRamp** de type boolean : **non utilisé pour le moment**. Permettra d'activer ou non la ramp.
 
+Deux méthodes publiques sont également disponibles :
+
+* **procedure generateHeightmap** : cette procédure permet de générer l'objet 3D en fonction de ses propriétés.
+
+* **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre.
 
 ## Exemple de rendu
 ![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/heightmap.png)
