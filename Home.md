@@ -6,7 +6,7 @@ Ce wiki est l'aide officielle de la librairie GBE3D pour Delphi.
 Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle et en cours de développement et sera donc complétée et améliorée au fil du temps.
 
 ## Sommaire
-* Installation
+* [Installation](https://github.com/gbegreg/GBE3D/wiki/Installation-de-GBE3D)
 * Utilisation
 * [TGBECubemap](https://github.com/gbegreg/GBE3D/wiki/TGBECubemap)
 * TGBEGrass
