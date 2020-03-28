@@ -9,7 +9,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle et
 * [Installation](https://github.com/gbegreg/GBE3D/wiki/Installation-de-GBE3D)
 * [Utilisation](https://github.com/gbegreg/GBE3D/wiki/Utilisation)
 * [TGBECubemap](https://github.com/gbegreg/GBE3D/wiki/TGBECubemap)
-* TGBEGrass
+* [TGBEGrass](https://github.com/gbegreg/GBE3D/wiki/TGBEGrass)
 * TGBEHeightmap
 * TGBEViewport3D
 
