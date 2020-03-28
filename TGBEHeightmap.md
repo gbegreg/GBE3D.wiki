@@ -28,7 +28,8 @@ Attention : plus il y aura de mailles, plus l'objet 3D sera précis mais plus il
 * **ShowLines** de type boolean : permet d'afficher ou non les lignes du maillage. Pour que cela soit effectif, il faut également renseigner la couleur qui sera utilisée pour le tracé (cf la propriété **MaterialLines** ).
 
 * **UseRamp** de type boolean : **non utilisé pour le moment**. Permettra d'activer ou non la ramp.
-<br><br>
+
+
 Deux méthodes publiques sont également disponibles :
 
 * **procedure generateHeightmap** : cette procédure permet de générer l'objet 3D en fonction de ses propriétés.
