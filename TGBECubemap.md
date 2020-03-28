@@ -7,8 +7,8 @@ Pour ce faire, nous devons générer un cube suffisamment grand et texturer chac
 
 ## TGBECubemap
 
-Le **TGBECubemap** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TMesh) standard.<br> 
-Comme pour tous les composants 3D, vous pouvez placer le composant comme vous le souhaitez via sa propriété **Position**. De même pour le tailler via sa propriété **Scale**.<br> 
+Le **TGBECubemap** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TMesh) standard.<br><br> 
+Comme pour tous les composants 3D, vous pouvez placer le composant comme vous le souhaitez via sa propriété **Position**. De même pour le tailler via sa propriété **Scale**.<br><br> 
 Pour lui appliquer une texture, il faudra, comme d'habitude, passer par sa propriété **MaterialSource**.
 
 En revanche, l'image de la texture devra avoir une certaine structure. En effet, celle ci devra être composée de 12 vignettes (4 vignettes par ligne sur 3 lignes).<br>
