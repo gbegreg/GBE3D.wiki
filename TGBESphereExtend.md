@@ -6,7 +6,9 @@ Il se base sur le composant [TSphere](http://docwiki.embarcadero.com/Libraries/R
 * une capsule;
 * un culbuto;
 * un pôt;
-* une pomme.
+* une pomme;
+* un losange 3D;
+* la sphère classique.
 
 Le **TGBESphereExtend** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TMesh) standard.<br><br>
 De plus, le **TGBESphereExtend** se base sur un **TSphere** et hérite donc de toutes ses propriétés et ses méthodes auxquelles il ajoute :<br><br>
