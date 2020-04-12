@@ -21,7 +21,5 @@ De plus, le **TGBESphereExtend** se base sur un **TSphere** et hérite donc de t
 
 Comme pour le TSphere, vous pouvez modifier ses propriétés SubdivisionsAxes et SubdivisionsHeight pour améliorer les détails mais attention : plus il y aura de détails (de polygônes), plus cela réclamera des ressources...
 
-## Exemples de rendu :
-![Démo GBESphereExtend](https://github.com/gbegreg/GBE3D/blob/master/sphereExtend.png)
-![Démo GBESphereExtend](https://github.com/gbegreg/GBE3D/blob/master/sphereExtend2.png)
-![Démo GBESphereExtend](https://github.com/gbegreg/GBE3D/blob/master/sphereExtend3.png)
+## Exemples de rendu (cliquer sur l'image pour accéder à la vidéo Youtube) :
+[![TGBESphereExtend](http://img.youtube.com/vi/8utLfSGGWY0/0.jpg)](http://www.youtube.com/watch?v=8utLfSGGWY0)
