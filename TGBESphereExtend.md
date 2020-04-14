@@ -1,7 +1,7 @@
 # TGBESphereExtend
 
 Le **TGBESphereExtend** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TMesh) standard.<br><br> 
-Il se base sur le composant [TSphere](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TSphere) standard. A partir de la sphère, il permet d'obtenir des objets suivant : 
+Il se base sur le composant [TSphere](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TSphere) standard. A partir de la sphère, il permet d'obtenir des objets suivants : 
 * un dôme;
 * une capsule;
 * un culbuto;
