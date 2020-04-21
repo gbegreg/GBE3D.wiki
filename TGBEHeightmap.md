@@ -15,7 +15,8 @@ Le **TGBEHeightmap** hérite donc de toutes ses propriétés et ses méthodes au
 * **Flou** de type integer : permet d'indiquer un niveau de flou plus ou moins élevé à l'image heightmap afin d'adoucir les aspérité du heightmap final. 0 pas de flou, plus le nombre indiqué sera élevé, plus le flou sera fort.
 
 * **Heightmap** de type TBitmap : contient l'image heightmap qui sera utilisée.<br>
-Cette image doit être en noir et plan et carrée (pour l'instant). La taille de cette image déterminera le nombre de mailles qui constituera le maillage. Une image de 128x128 pixels donnera donc 16 384 mailles. Attention, car plus il y a de mailles, plus cela réclamera des calculs ce qui pourra nuire sur les performances.<br><br>
+Cette image doit être en noir et plan et carrée (pour l'instant). La taille de cette image déterminera le nombre de mailles qui constituera le maillage. Une image de 128x128 pixels donnera donc 16 384 mailles.
+<br>Attention, car plus il y a de mailles, plus cela réclamera des calculs ce qui pourra nuire sur les performances.<br><br>
 
 * **MaterialLines** de type [TColorMaterialSource](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Materials.TColorMaterial) : permet de définir la couleur qui sera utilisée pour le tracé des lignes du maillage (si **ShowLines** est à true).
 
