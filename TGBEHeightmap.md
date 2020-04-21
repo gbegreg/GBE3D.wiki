@@ -16,24 +16,22 @@ Le **TGBEHeightmap** hérite donc de toutes ses propriétés et ses méthodes au
 
 * **Heightmap** de type TBitmap : contient l'image heightmap qui sera utilisée.<br>
 Cette image doit être en noir et plan et carrée (pour l'instant). La taille de cette image déterminera le nombre de mailles qui constituera le maillage. Une image de 128x128 pixels donnera donc 16 384 mailles.
-<br>Attention, car plus il y a de mailles, plus cela réclamera des calculs ce qui pourra nuire sur les performances.<br><br>
+<br>Attention, car plus il y a de mailles, plus cela réclamera des calculs ce qui pourra nuire sur les performances.<br>
+C'est le canal rouge de la coueur du pixel qui va donner la hauteur du sommet. Il y a donc dans cette version jusqu'à 255 niveaux de hauteur possibles.<br><br>
 
 * **MaterialLines** de type [TColorMaterialSource](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Materials.TColorMaterial) : permet de définir la couleur qui sera utilisée pour le tracé des lignes du maillage (si **ShowLines** est à true).
 
 * **MaterialSource** de type [TMaterialSource](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.MaterialSources.TMaterialSource) : permet d'affecter un matériau (couleur, texture, texture réagissant aux sources lumineuses...) à l'objet TGBEHeightmap.
 
-* **Ramp** de type TBitmap : **non utilisé pour le moment**. Il est prévu que ce bitmap serve à déterminer la couleur de la maille en fonction de sa hauteur.
-
 * **ShowLines** de type boolean : permet d'afficher ou non les lignes du maillage. Pour que cela soit effectif, il faut également renseigner la couleur qui sera utilisée pour le tracé (cf la propriété **MaterialLines** ).
 
-* **UseRamp** de type boolean : **non utilisé pour le moment**. Permettra d'activer ou non la ramp.
-
+* **UseRamp** de type boolean : Permet d'appliquer l'image utilisée dans le MaterialSource via la méthode de la rampe. C'est à dire que la couleur de la maille dépend de son altitude. 
 
 Deux méthodes publiques sont également disponibles :
 
 * **procedure generateHeightmap** : cette procédure permet de générer l'objet 3D en fonction de ses propriétés.
 
-* **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre.
+* **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre en tenant compte de la taille et de l'échelle du TGBEHeightmap.
 
 ## Exemple de rendu
 ![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/heightmap.png)
