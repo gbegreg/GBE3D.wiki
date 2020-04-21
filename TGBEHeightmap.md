@@ -34,7 +34,6 @@ Deux méthodes publiques sont également disponibles :
 * **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre en tenant compte de la taille et de l'échelle du TGBEHeightmap.
 
 ## Exemple de rendu
-![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/heightmap.png)
 [![TGBEHeightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
