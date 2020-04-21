@@ -35,3 +35,6 @@ Deux méthodes publiques sont également disponibles :
 
 ## Exemple de rendu
 ![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/heightmap.png)
+[![TGBEHeightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
