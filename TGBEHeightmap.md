@@ -8,12 +8,9 @@ Par exemple, voici une image heightmap :<br>
 Dans cette image, chaque pixel possède de coordonnées X et Y. Pour en générer un maillage en 3D, nous allons considérer que chaque pixel correspond à un sommet du maillage. Outre ses coordonnées X et Y, la troisième coordonnées nécessaire pour définir un point en 3D sera donnée par la couleur du pixel. Dans notre exemple avec une image en noir et blanc, plus la couleur sera sombre, plus le sommet sera bas et plus la couleur sera blanche, plus il sera haut. 
 
 ## TGBEHeightmap
-Le **TGBEHeightmap** descend du [TCustomMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TCustomMesh) standard.<br><br>
-De plus, le **TGBEHeightmap** se base sur un **TPlane** et se considèrera carré. Ce "carré" sera subdivisé en largeur et en hauteur en n subdivisions. Sur le quadrillage ainsi obtenu sera appliqué la technique du heightmap.<br><br>
+Le **TGBEHeightmap** descend du [TMesh](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TMesh) standard.<br><br>
 
 Le **TGBEHeightmap** hérite donc de toutes ses propriétés et ses méthodes auxquelles il ajoute :<br><br>
-* **Subdivisions** entier de type integer : il permet d'indiquer le nombre de subdivisions à utiliser. Le heightmap final sera composé de "subdivisions x subidivisions" mailles. <br>
-Attention : plus il y aura de mailles, plus l'objet 3D sera précis mais plus il réclamera des calculs. Veillez donc à rester sur des valeurs relativement faibles (inférieures à 512) pour conserver la fluidité. La puissance de la machine est importante à ce niveau.<br><br>
 
 * **Flou** de type integer : permet d'indiquer un niveau de flou plus ou moins élevé à l'image heightmap afin d'adoucir les aspérité du heightmap final. 0 pas de flou, plus le nombre indiqué sera élevé, plus le flou sera fort.
 
