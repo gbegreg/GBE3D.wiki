@@ -13,6 +13,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle et
 * [TGBEHeightmap](https://github.com/gbegreg/GBE3D/wiki/TGBEHeightmap)
 * [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend)
 * [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D)
+* [uGBEUtils3D.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEUtils3D)
 
 ## Remerciements
 Je vous remercie d'utiliser mes composants. N'hésitez pas, si vous le souhaitez, à participer au développement de cette suite de composants !
