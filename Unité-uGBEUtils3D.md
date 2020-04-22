@@ -1,6 +1,6 @@
 # Unité uGBEUtils3D.pas
 
-Cette unité contient des méthodes qui sont utilisées par les composants de la suite GBE3D mais que vous pouvez également utiliser dans vos programmes.
+Cette unité contient des méthodes qui sont utilisées par les composants de la suite GBE3D mais que vous pouvez également utiliser dans vos programmes. Elle regroupe donc diverses méthodes utilitaires.
 
 ## Méthode Barycentre
 
