@@ -1,6 +1,6 @@
 # TGBEJoystick
 
-Le TGBEJoystick permet de gérer un joystick pour interagir avec la scène 3D. Ce composant a été réalisé pour être utilisé avec le TGBEPlayerPosition.
+Le TGBEJoystick permet de gérer un joystick pour interagir avec la scène 3D. Ce composant a été réalisé pour être utilisé avec le [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBPlayerPosition).
 
 A compléter...
 
