@@ -25,4 +25,6 @@ Méthode spécifique au TGBEJoystick :
 **initialiserJoystick** : permet d'intialiser le joystick. Le cercle du milieu se repositionne au centre du composant.
 
 ## Exemple de rendu
-Voir la démo JoystickPlayer.
+[![TGBEJoystick](http://img.youtube.com/vi/8uJRnTzUtPY/0.jpg)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
