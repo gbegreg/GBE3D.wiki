@@ -12,7 +12,7 @@ Propriétés du composant :<br>
 
 **Acceleration** : single permettant de déterminer l'accélération du déplacement.<br>
 **angleDeVue** : utilisé lorsque le joystick est de type orientation. Il permet d'agir sur l'orientation de la caméra du [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br> 
-**deplacement** : utilisé lorsque le joystick est de type déplacement. Ce TPoint3D permettant d'obtenir le déplacement à effectuer.
+**deplacement** : utilisé lorsque le joystick est de type déplacement. Ce TPoint3D permet de savoir sur quels axes le déplacement va se faire. En fonction de vos besoins vous devez donc initialiser ce TPoint3D. Par exemple, pour un jeu de type FPS, le déplacement se fera que sur les axes X et Z, on l'initialisera avec Point3D(1, 0, 1). Pour un simulateur de vol par contre, les 3 axes X, Y et Z seront nécessaires, on l'initialisera alors avec Point3D(1, 1, 1). <br>
 **direction** : TPoint3D permettant d'obtenir la direction du déplacement.<br>
 **JoystickType** : permet de spécifier le type de joystick souhaité : un joystick d'orientation ou un joystick de déplacement.<br>
 **PlayerPosition** : permet de lier le composant [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>
