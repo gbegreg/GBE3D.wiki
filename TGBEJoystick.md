@@ -20,7 +20,9 @@ Propriétés du composant :<br>
 **ShowIntegrateJoystick** : boolean permettant de dessiner le joystick par défaut (les deux cercles concentriques) ou non.<br>
 **Viewport3D** : permet d'associer le TViewport3D associé (nécessaire afin de connaitre ses dimensions et gérer la sensibilité du joystick en fonction).<br>
 
+Méthode spécifique au TGBEJoystick :
 
+**initialiserJoystick** : permet d'intialiser le joystick. Le cercle du milieu se repositionne au centre du composant.
 
 ## Exemple de rendu
 Voir la démo JoystickPlayer.
