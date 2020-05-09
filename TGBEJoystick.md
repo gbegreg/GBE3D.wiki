@@ -10,9 +10,15 @@ Par défaut, le graphisme du joystick est composé de deux cercles concentriques
 
 Propriétés du composant :<br>
 
+**Acceleration** : single permettant de déterminer l'accélération du déplacement.<br>
 **angleDeVue** : utilisé lorsque le joystick est de type orientation. Il permet d'agir sur l'orientation de la caméra du [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br> 
+**deplacement** : utilisé lorsque le joystick est de type déplacement. Ce TPoint3D permettant d'obtenir le déplacement à effectuer.
+**direction** : TPoint3D permettant d'obtenir la direction du déplacement.<br>
 **JoystickType** : permet de spécifier le type de joystick souhaité : un joystick d'orientation ou un joystick de déplacement.<br>
 **PlayerPosition** : permet de lier le composant [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>
+**Sensitivity** : integer permettant de spécifier la sensibilité du joystick. Cette sensibilité dépend de la taille du TViewport3D associé et du déplacement effectué par l'utilisateur via la souris ou le doigt sur le TGBEJoystick.<br>
+**ShowIntegrateJoystick** : boolean permettant de dessiner le joystick par défaut (les deux cercles concentriques) ou non.<br>
+**Viewport3D** : permet d'associer le TViewport3D associé (nécessaire afin de connaitre ses dimensions et gérer la sensibilité du joystick en fonction).<br>
 
 
 
