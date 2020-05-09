@@ -10,8 +10,10 @@ Par défaut, le graphisme du joystick est composé de deux cercles concentriques
 
 Propriétés du composant :<br>
 
+**angleDeVue** : utilisé lorsque le joystick est de type orientation. Il permet d'agir sur l'orientation de la caméra du [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>  
+**JoystickType** : permet de spécifier le type de joystick souhaité : un joystick d'orientation ou un joystick de déplacement.<br>
 **PlayerPosition** : permet de lier le composant [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>
-**JoystickType** : permet de spécifier le type de josytick souhaité
+
 
 
 ## Exemple de rendu
