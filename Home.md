@@ -12,7 +12,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [TGBEGrass](https://github.com/gbegreg/GBE3D/wiki/TGBEGrass)
 * [TGBEHeightmap](https://github.com/gbegreg/GBE3D/wiki/TGBEHeightmap)
 * [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick)
-* [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBPlayerPosition)
+* [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition)
 * [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend)
 * [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D)
 * [uGBEUtils3D.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEUtils3D)
