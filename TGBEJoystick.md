@@ -6,7 +6,12 @@ Ce composant hérite du **TLayout**. Il s'agit donc d'un TLayout qui doit être 
 
 Le composant TGBEJoystick peut être de type différents. En effet, il peut être un joystick de déplacement du joueur ou de l'orientation du joueur et du placement de la caméra associée au joueur.
 
-Propriétés du composant :
+Par défaut, le graphisme du joystick est composé de deux cercles concentriques. Le cercle au milieu est déplaçable symbolisant l'action de l'utilisateur sur le joystick. Lorsque l'utilisateur relâche le joystick, le petit cercle revient au centre. De même, si l'utilisateur déplace la souris à l'extérieur du composant. 
+
+Propriétés du composant :<br>
+
+**PlayerPosition** : permet de lier le composant [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>
+**JoystickType** : permet de spécifier le type de josytick souhaité
 
 
 ## Exemple de rendu
