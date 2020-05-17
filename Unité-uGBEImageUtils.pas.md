@@ -16,3 +16,11 @@ La méthode prend en paramètre :<br>
 **colorBordure** de type TAlphaColorRec permet de spécifier la couleur de la bordure.<br>
 
 La démo GenererBruit permet d'avoir un exemple d'utilisation de cette méthode.
+
+## Méthode tileImage
+
+**function tileImage(imageOrigine : TBitmap; nbX, nbY : integer): TBitmap;**
+
+Cette méthode permet de dupliquer l'image d'origine nbX fois sur la largeur et nbY fois sur la hauteur. L'image retournée est donc une image de largeur imageOrigine.width x nbX et de hauteur imageOrigine.height x nbY.
+<br>
+Cela permet par exemple de générer une texture plus grande à partir de petites textures. 
