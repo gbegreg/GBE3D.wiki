@@ -11,8 +11,8 @@ Cette méthode permet de renvoyer une image TBitmap de taille **size** x **size*
 La méthode prend en paramètre :<br> 
 **size** de type integer est la taille en pixel d'un côté de l'image;<br>
 **blurLevel** de type integer est le niveau de flou souhaité (0 aucun flou);<br>
-**color** de type TAlphaColorRec correspond à la couleur de départ de l'algorithme;
-**bordure** de type boolean permet d'indiquer si l'image générée aura une bordure ou non;
-**colorBordure** de type TAlphaColorRec permet de spécifier la couleur de la bordure.
+**color** de type TAlphaColorRec correspond à la couleur de départ de l'algorithme;<br>
+**bordure** de type boolean permet d'indiquer si l'image générée aura une bordure ou non;<bt>
+**colorBordure** de type TAlphaColorRec permet de spécifier la couleur de la bordure.<br>
 
 La démo GenererBruit permet d'avoir un exemple d'utilisation de cette méthode.
