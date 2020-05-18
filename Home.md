@@ -15,8 +15,9 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition)
 * [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend)
 * [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D)
+* [uGBEImageUtils.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEImageUtils.pas)
 * [uGBEUtils3D.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEUtils3D)
-* [uHeightmap.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uHeightmap.pas)
+
 
 ## Remerciements
 Je vous remercie d'utiliser mes composants. N'hésitez pas, si vous le souhaitez, à participer au développement de cette suite de composants !
