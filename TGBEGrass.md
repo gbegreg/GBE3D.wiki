@@ -7,4 +7,4 @@ Il ressemble beaucoup au [TPlane](http://docwiki.embarcadero.com/Libraries/Rio/e
 **Wind** est un booléen : il va permettre d'activer ou non la simulation du vent. Cela va provoquer un mouvement latéral sinusoïdal des deux sommets du haut du composant.<br><br>
 
 ## Exemple de rendu
-![Exemple de TGBEGrass](https://github.com/gbegreg/GBE3D/blob/master/grass.png)
+![Exemple de TGBEGrass](https://github.com/gbegreg/GBE3D/blob/master/img/grass.png)
