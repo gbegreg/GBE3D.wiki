@@ -30,4 +30,4 @@ begin
 end;`
 
 ## Exemple de rendu
-![Démo Viewport3D](https://github.com/gbegreg/GBE3D/blob/master/viewport3D.png)
+![Démo Viewport3D](https://github.com/gbegreg/GBE3D/blob/master/img/viewport3D.png)
