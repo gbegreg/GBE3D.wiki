@@ -20,4 +20,4 @@ Les parties en noir ne seront pas utilisées. Il reste donc bien les 6 vignettes
 Je vous conseille de créer le TGBECubemap dynamiquement via code. En effet, le cubemap doit être suffisamment grand pour englober votre scène 3D, si vous le placer via l'éditeur d'interface, il masquera tout le contenu de votre scène...
 
 ## Exemple de rendu :
-![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/cubemap.png)
+![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/img/cubemap.png)
