@@ -22,6 +22,7 @@ Les méthodes suivantes sont également ajoutées : <br>
 * **moveClouds** : méthode à appeler dans votre code (dans la boucle principale du jeu) pour déplacer les nuages.<br>
 
 ## Exemple de rendu
+La démo Clouds fournie en exemple vous permet de voir un exemple d'utilisation du TGBEClouds.
 [![TGBEClouds](http://img.youtube.com/vi/UAIp_1fEw44/0.jpg)](https://www.youtube.com/watch?v=UAIp_1fEw44)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
