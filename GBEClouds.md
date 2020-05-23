@@ -19,5 +19,9 @@ Les méthodes suivantes sont également ajoutées : <br>
 
 * **generateClouds** : permet de générer les TPlane correspondant aux nuages de manière aléatoire.<br>
 
-* **moveClouds** : méthode à appeler dans votre code (dans la boucle principale du jeu) pour déplacer les nuages.
+* **moveClouds** : méthode à appeler dans votre code (dans la boucle principale du jeu) pour déplacer les nuages.<br>
 
+## Exemple de rendu
+[![TGBEClouds](http://img.youtube.com/vi/UAIp_1fEw44/0.jpg)](https://www.youtube.com/watch?v=UAIp_1fEw44)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
