@@ -21,6 +21,6 @@ Le calcul des ondes se fait dans le **OnRender** du composant, pour voir l'anima
 
 ## Exemple de rendu
 La démo Water fournie en exemple vous permet de voir un exemple d'utilisation du TGBEPlaneExtend.
-[![TGBEPlaneExtend](http://img.youtube.com/vi/UAIp_1fEw44/0.jpg)](https://www.youtube.com/watch?v=UAIp_1fEw44)
+[![TGBEPlaneExtend](http://img.youtube.com/vi/nfl99J1yhrM/0.jpg)](https://www.youtube.com/watch?v=nfl99J1yhrM)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
