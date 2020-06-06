@@ -27,9 +27,13 @@ C'est le canal rouge de la coueur du pixel qui va donner la hauteur du sommet. I
 
 * **UseRamp** de type boolean : Permet d'appliquer l'image utilisée dans le MaterialSource via la méthode de la rampe. C'est à dire que la couleur de la maille dépend de son altitude. 
 
-Deux méthodes publiques sont également disponibles :
+Quatre méthodes publiques sont également disponibles :
 
-* **procedure generateHeightmap** : cette procédure permet de générer l'objet 3D en fonction de ses propriétés.
+* **procedure loadHeightmapFromFile** : cette procédure permet de générer l'objet 3D directement depuis un fichier. La méthode prend en paramètre le nom complet du fichier image à utiliser.
+
+* **procedure loadHeightmapFromStream** : cette procédure permet de générer l'objet 3D directement depuis un stream. La méthode prend en paramètre le TStream à utiliser.
+
+* **procedure loadHeightmapFromResource** : cette procédure permet de générer l'objet 3D directement depuis une ressource. La méthode prend en paramètre le nom de la ressource.
 
 * **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre en tenant compte de la taille et de l'échelle du TGBEHeightmap.
 
