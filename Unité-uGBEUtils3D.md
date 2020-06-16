@@ -36,8 +36,7 @@ Cette méthode est faite pour déterminer s'il y a eu collision entre _objet_ et
 
 La méthode renvoie **true** s'il y a collision, **false** sinon.
 
-
-##Méthode interactionIHM
+## Méthode interactionIHM
 
 **procedure interactionIHM(viewport : TViewport3D);**
 
