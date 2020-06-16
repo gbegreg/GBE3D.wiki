@@ -30,8 +30,8 @@ Cette méthode renvoie dans un TPoint3D les dimensions de l'objet 3D passé en p
 
 **function DetectionCollisionObstacle(mesh : TMesh; objet : TControl3D):boolean;**
 
-Cette méthode utilise la technique du "bounding box" ([Wikipedia](https://en.wikipedia.org/wiki/Minimum_bounding_box) pour déterminer s'il y a collision entre un Mesh et un objet 3D. Cette méthode de détection de collision n'est pas très précise mais elle est simple et rapide.<br>
+Cette méthode utilise la technique du "bounding box" ([Wikipedia](https://en.wikipedia.org/wiki/Minimum_bounding_box)) pour déterminer s'il y a collision entre un Mesh et un objet 3D. Cette méthode de détection de collision n'est pas très précise mais elle est simple et rapide.<br>
 
-Cette méthode est faite pour déterminer s'il y a eu collision entre _objet_ et un enfant du _mesh_ qui aurait sa propriété tag à 1.
+Cette méthode est faite pour déterminer s'il y a eu collision entre _objet_ et un enfant du _mesh_ qui aurait sa propriété tag à 1. Plus précisément, vous devez placer un TDummy avec sa propriété tag à 1 et de lui associer tous les objets 3D à considérer comme obstacle en tant qu'enfant de ce TDummy. Ainsi, automatiquement, tous les objets enfants de ce TDummy seront considérés comme des obstacles.
 
 La méthode renvoie **true** s'il y a collision, **false** sinon.
