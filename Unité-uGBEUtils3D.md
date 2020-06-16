@@ -35,3 +35,10 @@ Cette méthode utilise la technique du "bounding box" ([Wikipedia](https://en.wi
 Cette méthode est faite pour déterminer s'il y a eu collision entre _objet_ et un enfant du _mesh_ qui aurait sa propriété tag à 1. Plus précisément, vous devez placer un TDummy avec sa propriété tag à 1 et de lui associer tous les objets 3D à considérer comme obstacle en tant qu'enfant de ce TDummy. Ainsi, automatiquement, tous les objets enfants de ce TDummy seront considérés comme des obstacles.
 
 La méthode renvoie **true** s'il y a collision, **false** sinon.
+
+
+##Méthode interactionIHM
+
+**procedure interactionIHM(viewport : TViewport3D);**
+
+Cette méthode prend en paramètre un TViewport3D et va rechercher dans ces enfants tous les objets TAnimation. Il va alors leur forcer un ProcessTick afin de ne pas bloquer les animations pendant les actions de l'utilisateur.
