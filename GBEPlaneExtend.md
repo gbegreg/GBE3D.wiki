@@ -17,6 +17,8 @@ Le **TGBEPlaneExtend** hérite donc du **TPlane** auxquel il ajoute les proprié
 
 * **Vitesse** de type single: permet de spécifier la vitesse de déplacement des ondes.<br>
 
+* **UseTasks** de type boolean : permet d'effectuer les mouvements des vagues via des TTasks. Cela permet d'optimiser le résultat.<br>
+
 Le calcul des ondes se fait dans le **OnRender** du composant, pour voir l'animation des vagues, il faut mettre à true **ActiveWaves** et faire régulièrement le rendu de la scène
 
 ## Exemple de rendu
