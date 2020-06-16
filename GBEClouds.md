@@ -10,6 +10,8 @@ Le **TGBEConeExtend** hérite donc du **TDummy** auxquel il ajoute les propriét
 
 * **NbClouds** de type integer : permet de spécifier le nombre de nuages à générer. Un nuage sera représenté par un TPlane. Plus il y aura de nuages, plus il y aura d'objets à déplacer et de polygones à gérer : les performances seront impactées.<br>
 
+* **UseTasks** de type boolean : permet d'effectuer les mouvements des nuages via des TTasks. Cela permet d'optimiser le résultat.
+
 * **WindSpeed** de type single : permet de spécifier la vitesse du vent et donc la vitesse de déplacement des nuages.<br>
 
 Les méthodes suivantes sont également ajoutées : <br>
