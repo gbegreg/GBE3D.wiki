@@ -6,10 +6,12 @@ Le composant dispose de sa propre caméra. Il est possible de choisir parmi deux
 
 Propriétés du composant :<br>
  
-**AngleOfView** : permet de spécifier la propriété AngleOfView de la caméra intégrée au composant.<br>
-**PositionCameraThirdPerson** : permet de spécifier la position de la caméra lorsqu'on sélectionne la vue à la troisième personne.<br>
-**NextPosition** : TDummy intégré au composant permettant de calculer la prochaine position du joueur en fonction de la vitesse et du sens de déplacement. Il est alors possible de vérifier qu'il n'y a pas de collision avec un obstacle avant d'affecter la nouvelle position calculée à l position du TGBEPlayerPosition.<br>
-**TypePosition** : permet de choisir le type de vue : à la première personne, à la troisième personne ou placement libre.<br>
+* **AngleOfView** : permet de spécifier la propriété AngleOfView de la caméra intégrée au composant.<br>
+* **PositionCameraThirdPerson** : permet de spécifier la position de la caméra lorsqu'on sélectionne la vue à la troisième personne.<br>
+* **NextPosition** : TDummy intégré au composant permettant de calculer la prochaine position du joueur en fonction de la vitesse et du sens de déplacement. Il est alors possible de vérifier qu'il n'y a pas de collision avec un obstacle avant d'affecter la nouvelle position calculée à l position du TGBEPlayerPosition.<br>
+* **TypePosition** : permet de choisir le type de vue : à la première personne, à la troisième personne ou placement libre.<br>
+
+Les propriétés **Depth**, **Height** et **Width** sont utilisées pour la détection du joueur avec les obstacles de la scène 3D.<br>
 
 Méthodes du composant :<br>
 
