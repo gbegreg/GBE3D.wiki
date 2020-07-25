@@ -11,6 +11,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [TGBEClouds](https://github.com/gbegreg/GBE3D/wiki/GBEClouds)
 * [TGBEConeExtend](https://github.com/gbegreg/GBE3D/wiki/GBEConeExtend)
 * [TGBECubemap](https://github.com/gbegreg/GBE3D/wiki/TGBECubemap)
+* [TGBECylinderExtend](https://github.com/gbegreg/GBE3D/wiki/TGBECylinderExtend)
 * [TGBEGrass](https://github.com/gbegreg/GBE3D/wiki/TGBEGrass)
 * [TGBEHeightmap](https://github.com/gbegreg/GBE3D/wiki/TGBEHeightmap)
 * [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick)
