@@ -29,5 +29,11 @@ Le **TGBECubeExtend** hérite donc du **TDummy** et il crée 6 TPlane enfants. I
 
 * **MaterialSourceFaceTop** de type [TMaterialSource](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Materials.TMaterialSource) qui permet de spécifier le material à appliquer sur la face de dessus du cube.
 
+* **SubdivisionsDepth** de type integer permet d'indiquer le nombre de subdivisions en profondeur. Cela permet par exemple d'améliorer l'éclairage de la surface en mode spot ou point.
+
+* **SubdivisionsHeight** de type integer permet d'indiquer le nombre de subdivisions en hauteur. Cela permet par exemple d'améliorer l'éclairage de la surface en mode spot ou point.
+
+* **SubdivisionsWidth** de type integer permet d'indiquer le nombre de subdivisions en largeur. Cela permet par exemple d'améliorer l'éclairage de la surface en mode spot ou point.
+
 # Démo **demoCubeExtend**
 ![Démo TGBECubeExtend](https://github.com/gbegreg/GBE3D/blob/master/img/cubeExtend.png)
