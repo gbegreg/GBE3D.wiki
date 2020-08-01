@@ -1,4 +1,4 @@
-# TGBEConeExtend
+# TGBECylinderExtend
 
 Le **TGBECylinderExtend** descend du [TCylinder](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Objects3D.TCylinder) standard.<br><br> 
 Il permet de spécifier en plus deux materials spécifiques : un pour le dessus du cylindre et l'autre pour le dessous.
