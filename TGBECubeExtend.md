@@ -36,4 +36,6 @@ Le **TGBECubeExtend** hérite donc du **TDummy** et il crée 6 TPlane enfants. I
 * **SubdivisionsWidth** de type integer permet d'indiquer le nombre de subdivisions en largeur. Cela permet par exemple d'améliorer l'éclairage de la surface en mode spot ou point.
 
 # Démo **demoCubeExtend**
-![Démo TGBECubeExtend](https://github.com/gbegreg/GBE3D/blob/master/img/cubeExtend.png)
+[![TGBECubeExtend](http://img.youtube.com/vi/Znxht-2DwZs/0.jpg)](https://www.youtube.com/watch?v=Znxht-2DwZs)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
