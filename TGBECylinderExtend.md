@@ -9,5 +9,5 @@ Le **TGBECylinderExtend** hérite donc du **TCylinder** auquel il ajoute :<br><b
 
 * **MaterialSourceTop** de type [TMaterialSource](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Materials.TMaterialSource) : permettant de définir le material du dessus du cylindre.
 
-# Démo **demoCynderExtend**
+# Démo **demoCylinderExtend**
 ![Démo TGBECylinderExtend](https://github.com/gbegreg/GBE3D/blob/master/img/cylinderExtend.png)
