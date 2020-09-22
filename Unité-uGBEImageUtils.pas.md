@@ -23,4 +23,10 @@ La démo GenererBruit permet d'avoir un exemple d'utilisation de cette méthode.
 
 Cette méthode permet de dupliquer l'image d'origine nbX fois sur la largeur et nbY fois sur la hauteur. L'image retournée est donc une image de largeur imageOrigine.width x nbX et de hauteur imageOrigine.height x nbY.
 <br>
-Cela permet par exemple de générer une texture plus grande à partir de petites textures. 
+Cela permet par exemple de générer une texture plus grande à partir de petites textures.
+
+## Méthode cropImage
+
+**function cropImage(originBitmap : TBitmap; Xpos, Ypos, width, height: integer): TBitmap;**
+
+Cette méthode permet de ne prendre qu'une partie d'une image et renvoie cette partie de l'image d'origine dans un TBitmap.
