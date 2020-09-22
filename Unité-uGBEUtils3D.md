@@ -28,7 +28,7 @@ Cette méthode renvoie dans un TPoint3D les dimensions de l'objet 3D passé en p
 
 ## Méthode DetectionCollisionObstacle
 
-**function DetectionCollisionObstacle(mesh : TMesh; objet : TControl3D):boolean;**
+**function DetectionCollisionObstacle(mesh : TMesh; objet : TControl3D):TGBECollisionRetour;**
 
 Cette méthode utilise la technique du "bounding box" ([Wikipedia](https://en.wikipedia.org/wiki/Minimum_bounding_box)) pour déterminer s'il y a collision entre un Mesh et un objet 3D. Cette méthode de détection de collision n'est pas très précise mais elle est simple et rapide.<br>
 
@@ -41,3 +41,15 @@ La méthode renvoie **true** s'il y a collision, **false** sinon.
 **procedure interactionIHM(viewport : TViewport3D);**
 
 Cette méthode prend en paramètre un TViewport3D et va rechercher dans ces enfants tous les objets TAnimation. Il va alors leur forcer un ProcessTick afin de ne pas bloquer les animations pendant les actions de l'utilisateur.
+
+## Méthode collisionDummyChilds
+
+**function collisionDummyChilds(aDummy: TDummy; objet3D : TControl3D): TGBECollisionRetour;**
+
+Cette méthode prend en paramètre un TDummy et un TControl3D. Elle va retourner un TGBECollisionRetour qui va indiquer s'il y a collision entre l'objet3D et les enfants du TDummy.
+
+## Méthode collisionEntre2Objets
+
+**function collisionEntre2Objets(objet1, objet2 : TControl3D): TGBECollisionRetour;**
+
+Cette méthode prend en paramètre deux TControl3D. Elle va retourner un TGBECollisionRetour qui va indiquer s'il y a collision entre les deux objet3D.
