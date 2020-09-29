@@ -46,7 +46,7 @@ Cette démo montre l'utilisation du composant [TGBEGrass](https://github.com/gbe
 
 Cette démo montre l'utilisation du composant [TGBEHeightmap](https://github.com/gbegreg/GBE3D/wiki/TGBEHeightmap).
 
-[![TGBEHeightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
+[![Heightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
 
@@ -54,7 +54,7 @@ Cette démo montre l'utilisation du composant [TGBEHeightmap](https://github.com
 
 Cette démo montre l'utilisation d'un ensemble de composants. Cette démo peut servir de base à un jeu.
 
-[![Island](https://www.youtube.com/watch?v=J4u8enI74-k)](https://www.youtube.com/watch?v=J4u8enI74-k)
+[![Island](https://img.youtube.com/vi/J4u8enI74-k/0.jpg)](https://www.youtube.com/watch?v=J4u8enI74-k)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
 
