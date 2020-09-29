@@ -87,3 +87,11 @@ Cette démo montre l'utilisation d'un ensemble de composants. Cette démo a ét�
 Cette démo montre l'utilisation du composant [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D).
 
 ![Démo Viewport3DView](https://github.com/gbegreg/GBE3D/blob/master/img/viewport3D.png)
+
+# Water
+
+Cette démo montre l'utilisation du composant [TGBEPlaneExtend](https://github.com/gbegreg/GBE3D/wiki/GBEPlaneExtend).
+
+[![Heightmap](http://img.youtube.com/vi/nfl99J1yhrM/0.jpg)](https://www.youtube.com/watch?v=nfl99J1yhrM)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
