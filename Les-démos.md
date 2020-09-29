@@ -22,3 +22,9 @@ Cette démo montre l'utilisation du composant [TGBECubeExtend](https://github.co
 Cette démo montre l'utilisation du composant [TGBECubemap](https://github.com/gbegreg/GBE3D/wiki/TGBECubemap).
 
 ![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/img/cubemap.png)
+
+# CylinderExtend
+
+Cette démo montre l'utilisation du composant [TGBECylinderExtend](https://github.com/gbegreg/GBE3D/wiki/TGBECylinderExtend).
+
+![Démo CylinderExtend](https://github.com/gbegreg/GBE3D/blob/master/img/cylinderExtend.png)
