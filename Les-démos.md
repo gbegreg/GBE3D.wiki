@@ -73,3 +73,11 @@ Cette démo montre l'utilisation du composant [TGBESphereExtend](https://github.
 [![Heightmap](http://img.youtube.com/vi/8utLfSGGWY0/0.jpg)](https://www.youtube.com/watch?v=8utLfSGGWY0)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
+
+# Stopcovid-10
+
+Cette démo montre l'utilisation d'un ensemble de composants. Cette démo a été réalisé lors de la Game Jam 2020 de developpez.com.
+
+[![StopCovid10](https://img.youtube.com/vi/k1Rl70AJFPI/0.jpg)](https://www.youtube.com/watch?v=k1Rl70AJFPI)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
