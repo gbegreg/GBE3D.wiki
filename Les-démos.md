@@ -62,6 +62,6 @@ Cette démo montre l'utilisation d'un ensemble de composants. Cette démo peut s
 
 Cette démo montre l'utilisation des composants [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick) et [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).
 
-[![JoystickPlayer](https://img.youtube.com/vi/8uJRnTzUtPY-k/0.jpg)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
+[![JoystickPlayer](https://github.com/gbegreg/GBE3D/blob/master/img/joystickplayer.png)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
