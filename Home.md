@@ -22,6 +22,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D)
 * [uGBEImageUtils.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEImageUtils.pas)
 * [uGBEOptionsUtils.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEOptionsUtils)
+* [uGBESound.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBESound)
 * [uGBEUtils3D.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEUtils3D)
 
 
