@@ -13,6 +13,7 @@ Cette démo montre l'utilisation du composant [TGBEClouds](https://github.com/gb
 # Cube
 
 Cette démo montre l'utilisation du composant [TGBECubeExtend](https://github.com/gbegreg/GBE3D/wiki/TGBECubeExtend).
+
 [![TGBECubeExtend](http://img.youtube.com/vi/Znxht-2DwZs/0.jpg)](https://www.youtube.com/watch?v=Znxht-2DwZs)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
@@ -28,3 +29,15 @@ Cette démo montre l'utilisation du composant [TGBECubemap](https://github.com/g
 Cette démo montre l'utilisation du composant [TGBECylinderExtend](https://github.com/gbegreg/GBE3D/wiki/TGBECylinderExtend).
 
 ![Démo CylinderExtend](https://github.com/gbegreg/GBE3D/blob/master/img/cylinderExtend.png)
+
+# GenererBruit
+
+Cette démo montre l'utilisation de la méthode utilitaire generateDiamondSquare de [uGBEImageUtils.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEImageUtils.pas)
+
+![Démo CylinderExtend](https://github.com/gbegreg/GBE3D/blob/master/img/genererbruit.png)
+
+# Grass
+
+Cette démo montre l'utilisation du composant [TGBEGrass](https://github.com/gbegreg/GBE3D/wiki/TGBEGrass).
+
+![Démo Grass](https://github.com/gbegreg/GBE3D/blob/master/img/grass.png)
