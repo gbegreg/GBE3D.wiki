@@ -25,6 +25,8 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [uGBESound.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBESound)
 * [uGBEUtils3D.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEUtils3D)
 
+## Les démos fournies
+Cette [page](https://github.com/gbegreg/GBE3D/wiki/Les-d%C3%A9mos) vous permet de retrouver les démos fournies avec la site GBE3D.
 
 ## Remerciements
 Je vous remercie d'utiliser mes composants. N'hésitez pas, si vous le souhaitez, à participer au développement de cette suite de composants !
