@@ -81,3 +81,9 @@ Cette démo montre l'utilisation d'un ensemble de composants. Cette démo a ét�
 [![StopCovid10](https://img.youtube.com/vi/k1Rl70AJFPI/0.jpg)](https://www.youtube.com/watch?v=k1Rl70AJFPI)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
+
+# Viewport3DView
+
+Cette démo montre l'utilisation du composant [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D).
+
+![Démo Viewport3DView](https://github.com/gbegreg/GBE3D/blob/master/img/viewport3D.png)
