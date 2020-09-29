@@ -41,3 +41,11 @@ Cette démo montre l'utilisation de la méthode utilitaire generateDiamondSquare
 Cette démo montre l'utilisation du composant [TGBEGrass](https://github.com/gbegreg/GBE3D/wiki/TGBEGrass).
 
 ![Démo Grass](https://github.com/gbegreg/GBE3D/blob/master/img/grass.png)
+
+# Heightmap
+
+Cette démo montre l'utilisation du composant [TGBEHeightmap](https://github.com/gbegreg/GBE3D/wiki/TGBEHeightmap).
+
+[![TGBEHeightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
