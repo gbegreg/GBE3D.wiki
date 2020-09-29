@@ -16,3 +16,9 @@ Cette démo montre l'utilisation du composant [TGBECubeExtend](https://github.co
 [![TGBECubeExtend](http://img.youtube.com/vi/Znxht-2DwZs/0.jpg)](https://www.youtube.com/watch?v=Znxht-2DwZs)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
+
+# Cubemap
+
+Cette démo montre l'utilisation du composant [TGBECubemap](https://github.com/gbegreg/GBE3D/wiki/TGBECubemap).
+
+![Démo Cubemap](https://github.com/gbegreg/GBE3D/blob/master/img/cubemap.png)
