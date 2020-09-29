@@ -65,3 +65,11 @@ Cette démo montre l'utilisation des composants [TGBEJoystick](https://github.co
 [![JoystickPlayer](https://github.com/gbegreg/GBE3D/blob/master/img/joystickplayer.png)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
+
+# SphereExtend
+
+Cette démo montre l'utilisation du composant [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend).
+
+[![Heightmap](http://img.youtube.com/vi/8utLfSGGWY0/0.jpg)](https://www.youtube.com/watch?v=8utLfSGGWY0)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
