@@ -49,3 +49,12 @@ Cette démo montre l'utilisation du composant [TGBEHeightmap](https://github.com
 [![TGBEHeightmap](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://www.youtube.com/watch?v=PdKGRPESPKQ)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
+
+# Island
+
+Cette démo montre l'utilisation d'un ensemble de composants. Cette démo peut servir de base à un jeu.
+
+[![Island](https://www.youtube.com/watch?v=J4u8enI74-k)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
+
