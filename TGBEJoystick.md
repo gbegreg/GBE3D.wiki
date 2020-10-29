@@ -8,7 +8,7 @@ Le composant TGBEJoystick peut être de type différents. En effet, il peut êtr
 
 Par défaut, le graphisme du joystick est composé de deux cercles concentriques. Le cercle au milieu est déplaçable symbolisant l'action de l'utilisateur sur le joystick. Lorsque l'utilisateur relâche le joystick, le petit cercle revient au centre. De même, si l'utilisateur déplace la souris à l'extérieur du composant. 
 
-Propriétés du composant :<br>
+## Propriétés du composant :<br>
 
 **Acceleration** : single permettant de déterminer l'accélération du déplacement.<br>
 **angleDeVue** : utilisé lorsque le joystick est de type orientation. Il permet d'agir sur l'orientation de la caméra du [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br> 
@@ -20,9 +20,17 @@ Propriétés du composant :<br>
 **ShowIntegrateJoystick** : boolean permettant de dessiner le joystick par défaut (les deux cercles concentriques) ou non.<br>
 **Viewport3D** : permet d'associer le TViewport3D associé (nécessaire afin de connaitre ses dimensions et gérer la sensibilité du joystick en fonction).<br>
 
-Méthode spécifique au TGBEJoystick :
+## Méthodes spécifiques au TGBEJoystick :
 
 **initialiserJoystick** : permet d'intialiser le joystick. Le cercle du milieu se repositionne au centre du composant.
+
+**OrientationKeyManagement(rightKey, leftKey, upKey, downKey, goUp, goDown : boolean; sensibility, speed, maxspeed : single):single;** : cette méthode permet de prendre en compte les éventuelles interactions de l'utilisateur avec les touches du clavier et le joystick. <br>
+_rightKey_ est un boolean indiquant si la touche "droite" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+_leftKey_ est un boolean indiquant si la touche "gauche" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+_upKey_ est un boolean indiquant si la touche "haut" est enfoncée pour avancer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+_downKey_ est un boolean indiquant si la touche "bas" est enfoncée pour reculer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+_goUp_ est un boolean indiquant si la touche "Point de vue vers le haut" est enfoncée pour orienter la caméra vers le haut. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+_goDown_ est un boolean indiquant si la touche "Point de vue vers le bas" est enfoncée pour orienter la caméra vers la bas. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
 
 ## Exemple de rendu
 [![TGBEJoystick](http://img.youtube.com/vi/8uJRnTzUtPY/0.jpg)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
