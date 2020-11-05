@@ -66,6 +66,13 @@ Cette démo montre l'utilisation des composants [TGBEJoystick](https://github.co
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
 
+# MultiTexturing
+
+Cette démo montre l'utilisation de la méthode MultiTexturing qui permet de générer une image à partir de plusieurs autre images. 
+
+![Démo Grass](https://github.com/gbegreg/GBE3D/blob/master/img/multitexturing.png)
+
+
 # SphereExtend
 
 Cette démo montre l'utilisation du composant [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend).
