@@ -49,6 +49,8 @@ Cette méthode permet de générer un TBitmap résultant du traitement de multit
 
 **tailleCrop ** est un entier qui précise la taille (en pixel) du découpage de imgCarte. En effet, les textures fournies peuvent être plus petites que l'imgCarte. Exemple si imgCarte est une image de 2048x2048 pixels et que les textures sont en 512x512, alors tailleCrop peut prendre au maximum la valeur de 512.
 
+La démo Multitexturing est un exemple d'utilisation.
+
 ## Méthode MultiTexturingZone
 
 **MultiTexturingZone(img : TBitmap): TBitmap;**
