@@ -16,9 +16,10 @@ Les propriétés **Depth**, **Height** et **Width** sont utilisées pour la dét
 Méthodes du composant :<br>
 
 **getCamera** : permet de récupérer la caméra intégrée et ainsi avoir accès ses propriétés.<br>
-**getDummyOrientation** : permet d'avoir accès au TDummy d'orientation (utilisé par le composant [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick).
-**getPositionDirection** : permet d'avoir accès au TDummy permettant de définir l'orientation du déplacement (utilisé par le composant [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick).
-
+**getDummyOrientation** : permet d'avoir accès au TDummy d'orientation (utilisé par le composant [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick).<br>
+**getPositionDirection** : permet d'avoir accès au TDummy permettant de définir l'orientation du déplacement (utilisé par le composant [TGBEJoystick](https://github.com/gbegreg/GBE3D/wiki/TGBEJoystick).<br>
+**getSidewayRightDirection** : permet d'avoir accès au TDummy qui permet de se déplacer latéralement sur la droite.<br>
+**getSidewayLeftDirection** : permet d'avoir accès au TDummy qui permet de se déplacer latéralement sur la gauche.<br>
 
 
 
