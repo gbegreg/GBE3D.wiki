@@ -28,12 +28,12 @@ Par défaut, le graphisme du joystick est composé de deux cercles concentriques
 **initialiserJoystick** : permet d'intialiser le joystick. Le cercle du milieu se repositionne au centre du composant.
 
 **OrientationKeyManagement(rightKey, leftKey, upKey, downKey, goUp, goDown : boolean; sensibility, speed, maxspeed : single):single;** : cette méthode permet de prendre en compte les éventuelles interactions de l'utilisateur avec les touches du clavier et le joystick. <br>
-_rightKey_ est un boolean indiquant si la touche "droite" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
-_leftKey_ est un boolean indiquant si la touche "gauche" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
-_upKey_ est un boolean indiquant si la touche "haut" est enfoncée pour avancer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
-_downKey_ est un boolean indiquant si la touche "bas" est enfoncée pour reculer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
-_goUp_ est un boolean indiquant si la touche "Point de vue vers le haut" est enfoncée pour orienter la caméra vers le haut. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
-_goDown_ est un boolean indiquant si la touche "Point de vue vers le bas" est enfoncée pour orienter la caméra vers la bas. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**rightKey** est un boolean indiquant si la touche "droite" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**leftKey** est un boolean indiquant si la touche "gauche" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**upKey** est un boolean indiquant si la touche "haut" est enfoncée pour avancer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**downKey** est un boolean indiquant si la touche "bas" est enfoncée pour reculer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**goUp** est un boolean indiquant si la touche "Point de vue vers le haut" est enfoncée pour orienter la caméra vers le haut. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
+**goDown** est un boolean indiquant si la touche "Point de vue vers le bas" est enfoncée pour orienter la caméra vers la bas. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
 
 ## Exemple de rendu
 [![TGBEJoystick](http://img.youtube.com/vi/8uJRnTzUtPY/0.jpg)](https://www.youtube.com/watch?v=8uJRnTzUtPY)
