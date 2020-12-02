@@ -18,6 +18,8 @@ Par rapport au **TViwport3D** standard, **TGBEViewport3D** apporte les propriét
 
 * **procedure DoRemoveView(camera: TCamera);** : permet de supprimer une vue. Le TGBEViewport3D ne génèrera plus d'image TBitmap pour cette caméra.
 
+* **DoClearListView** : permet de supprimer toutes les vues.
+
 * **function getBitmapFromView(camera: TCamera):TBitmap;** : permet de retourner un [TBitmap](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Graphics.TBitmap) depuis la point de vue de la caméra (de type [TCamera](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Controls3D.TCamera) passée en paramètre.
 
 ## Utilisation
