@@ -27,7 +27,7 @@ Par défaut, le graphisme du joystick est composé de deux cercles concentriques
 
 **initialiserJoystick** : permet d'intialiser le joystick. Le cercle du milieu se repositionne au centre du composant.
 
-**OrientationKeyManagement(rightKey, leftKey, upKey, downKey, goUp, goDown : boolean; sensibility, speed, maxspeed : single):single;** : cette méthode permet de prendre en compte les éventuelles interactions de l'utilisateur avec les touches du clavier et le joystick. <br>
+**OrientationKeyManagement(rightKey, leftKey, upKey, downKey, goUp, goDown, sideWayRight, sideWayLeft : boolean; sensibility, speed, maxspeed : single):single;** : cette méthode permet de prendre en compte les éventuelles interactions de l'utilisateur avec les touches du clavier et le joystick. <br>
 **rightKey** est un boolean indiquant si la touche "droite" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
 **leftKey** est un boolean indiquant si la touche "gauche" est enfoncée. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
 **upKey** est un boolean indiquant si la touche "haut" est enfoncée pour avancer par exemple. A vous de mettre à true en fonction de la/les touche(s) souhaitée(s).<br>
