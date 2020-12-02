@@ -14,7 +14,10 @@ Par défaut, le graphisme du joystick est composé de deux cercles concentriques
 **angleDeVue** : utilisé lorsque le joystick est de type orientation. Il permet d'agir sur l'orientation de la caméra du [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br> 
 **deplacement** : utilisé lorsque le joystick est de type déplacement. Ce TPoint3D permet de savoir sur quels axes le déplacement va se faire. En fonction de vos besoins vous devez donc initialiser ce TPoint3D. Par exemple, pour un jeu de type FPS, le déplacement se fera que sur les axes X et Z, on l'initialisera avec Point3D(1, 0, 1). Pour un simulateur de vol par contre, les 3 axes X, Y et Z seront nécessaires, on l'initialisera alors avec Point3D(1, 1, 1). En fonction de l'orientation de la scène 3D, vous pouvez aussi initialiser avec des valeurs négatives.<br>
 **direction** : TPoint3D permettant d'obtenir la direction du déplacement.<br>
+**directionSidewayRight** : TPoint3D permettant d'obtenir la direction du déplacement latéral droit.<br>
+**directionSidewayLeft** : TPoint3D permettant d'obtenir la direction du déplacement latéral gauche.<br>
 **JoystickType** : permet de spécifier le type de joystick souhaité : un joystick d'orientation, un joystick de déplacement ou les deux à la fois.<br>
+**MouseCapture** : permet de capturer la souris lorsque l'utilisateur clique sur le composant et tant qu'il appuie sur le bouton.<br>
 **PlayerPosition** : permet de lier le composant [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition).<br>
 **Sensitivity** : integer permettant de spécifier la sensibilité du joystick. Cette sensibilité dépend de la taille du TViewport3D associé et du déplacement effectué par l'utilisateur via la souris ou le doigt sur le TGBEJoystick.<br>
 **ShowIntegrateJoystick** : boolean permettant de dessiner le joystick par défaut (les deux cercles concentriques) ou non.<br>
