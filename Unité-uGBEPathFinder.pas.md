@@ -25,4 +25,29 @@ C'est une énumération qui permet de spécifier le mode de traitement qui sera 
 
 Représente l'objet qui réalisera le traitement.
 
-**NoeudDepart** : indique le TGBENoeud de départ
+## Propriétés
+
+**NoeudDepart** : de type TGBENoeud, indique le TGBENoeud de départ;
+
+**NoeudArrivee** : de type TGBENoeud, indique le TGBENoeud d'arrivée;
+
+**LargeurGrille** : de type integer, indique la largeur de la grille;
+
+**HauteurGrille** : de type integer, indique la heuteur de la grille;
+
+**CoutDeplacementCote** : de type integer, indique le cout de déplacement d'une case à une case adjacente;
+
+**CoutDeplacementDiagonal** : de type integer, indique le cout de déplacement d'une case à une case en diagonal;
+
+**AutoriserDeplacementDiagonal** : de type boolean, indique si les déplacements en diagonal sont autorisé;
+
+**QuePremiereEtape** : de type boolean, indique si seulement la première étape de l'algorithme est réalisée;
+
+**Mode** : de type TGBEPathFinderMode, indique le mode de traitement;
+
+**listeChemin** : de type TDictionary<TPoint, TGBENoeud>, cette liste de noeuds contient le résultat du traitement : le chemin trouvé si **QuePremiereEtape** est à false, les cases possibles étudiées sinon.
+
+**listeNoeudsObstacles** : de type TDictionary<TPoint, TGBENoeud>, cette liste de noeuds contient les noeuds considérés comme obstacles et donc infranchissables.
+
+## Méthodes
+
