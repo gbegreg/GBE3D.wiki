@@ -51,3 +51,6 @@ Représente l'objet qui réalisera le traitement.
 
 ## Méthodes
 
+**function RechercherChemin:boolean**
+
+  Cette méthode lance le traitement de recherche de chemin. Elle renvoie true si un chemin est trouvé et **listeChemin** contiendra les noeuds constituant le chemin, false si aucun chemin n'est trouvé.
