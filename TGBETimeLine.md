@@ -9,6 +9,8 @@ Par rapport au **TFloatAnimation** standard, **TGBETimeLine** apporte les propri
 
 * propriété **count** de type integer : indique le nombre d'étape.
 
+* propriété **loopSteps** de type boolean : permet de boucler sur les étapes : à la fin de la dernière étape de la liste, on enchaine sur la première étape de la liste pour rejouer la liste des étapes et ainsi de suite.
+
 * procedure **clear;** : permet d'effacer la liste des étapes.
 
 * procedure **addStep(aStep : TGBEStep);** : permet d'ajouter une étape.
