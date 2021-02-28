@@ -1,26 +1,26 @@
-Le **TGBETimeLine** descend du [TFloatAnimation](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Ani.TFloatAnimation) standard.<br><br> 
+# TGBETimeLine
 
-Tout comme le TFloatAnimation, le **TGBETimeLine** doit être rattaché à un composant parent en vue de l'animer. La différence avec le TFloatAnimation standard est qu'il permet de définir un ensemble d'étapes (steps) pour l'animation.
+## TGBETimeLine
 
-Le TFloatAnimation standard permet d'animer un objet sur une propriété. Le **TGBETimeLine** permet d'enchainer plusieurs animations sur un objet.
-Par exemple, on souhaite animer un bouton avec dans un premier temps un déplacement horizontal, puis on enchaine par une rotation et on termine par un étirement horizontal.
+Ce composant descend du [TFloatAnimation](http://docwiki.embarcadero.com/Libraries/Rio/en/FMX.Ani.TFloatAnimation) standard. Il apporte la possibilité d'ajouter des étapes dans l'animation. Ainsi, vous pouvez par exemple déplacer un objet sur l'axe X dans une première étape, puis le faire tourner dans une deuxième étape et l'étirer dans une troisième.
+Il faut définir une liste d'étape (TGBEStep) qui s'enchaineront automatiquement.
 
-# Record TGBEStep
+Par rapport au **TFloatAnimation** standard, **TGBETimeLine** apporte les propriétés et méthodes suivantes :
 
-Record permettant de définir une étape de l'animation. Les attributs de ce record correspondent aux attributs d'une animation.
+* propriété **count** de type integer : indique le nombre d'étape.
 
-# Propriété Count
+* procedure **clear;** : permet d'effacer la liste des étapes.
 
-Permet de connaître le nombre d'étapes de la time line.
+* procedure **addStep(aStep : TGBEStep);** : permet d'ajouter une étape.
 
-# Méthode Clear
+* procedure **run** : permet d'exécuter l'animation.
 
-Permet de vider la liste des étapes.
+## TGBEStep
 
-# Méthode addStep(aStep : TGBEStep)
+Record permettant de définir une étape. 
 
-Permet d'ajouter une étape à la liste des étapes.
-
-# Méthode run
-
-Permet d'exécuter la Time line. Toutes les étapes seront jouées les unes à la suite des autres.
+## Utilisation
+* Placez (ou créez dynamiquement) un **TGBETimeLine** sur votre fiche.<br>
+* Affecter son parent au composant que vous souhaiter animer.<br>
+* Ajouter des étapes en définissant des **TGBEStep** que vous affectez via la méthode **addStep** au **TGBETimeLine**.<br>
+* Lancer la timeline via la méthode **run** du **TGBETimeLine**.
