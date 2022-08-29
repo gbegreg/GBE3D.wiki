@@ -89,6 +89,14 @@ Cette démo montre l'utilisation d'un ensemble de composants. Cette démo a ét�
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
 
+# Terrain
+
+Cette démo montre l'utilisation du [TGBETerrain](https://github.com/gbegreg/GBE3D/wiki/TGBETerrain).
+
+[![StopCovid10](https://img.youtube.com/vi/Uu9UN-ubxSU/0.jpg)](https://youtu.be/Uu9UN-ubxSU)
+
+(cliquez sur l'image pour accéder à la vidéo Youtube)
+
 # Viewport3DView
 
 Cette démo montre l'utilisation du composant [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D).
