@@ -33,6 +33,6 @@ Trois méthodes publiques sont également disponibles :
 * **function getHeight(P: TPoint3D): single** : cette fonction renvoie un réel correspondant à la hauteur du maillage au point passé en paramètre en tenant compte de la taille et de l'échelle du TGBEHeightmap.
 
 ## Exemple de rendu
-[![TGBETerrain](http://img.youtube.com/vi/PdKGRPESPKQ/0.jpg)](https://youtu.be/Uu9UN-ubxSU)
+[![TGBETerrain](http://img.youtube.com/vi/Uu9UN-ubxSU/0.jpg)](https://youtu.be/Uu9UN-ubxSU)
 
 (cliquez sur l'image pour accéder à la vidéo Youtube)
