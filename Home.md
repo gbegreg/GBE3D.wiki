@@ -19,6 +19,7 @@ Il s'agit d'une suite de composants Firemonkey additionnels pour Delphi. Elle es
 * [TGBEPlaneExtend](https://github.com/gbegreg/GBE3D/wiki/GBEPlaneExtend)
 * [TGBEPlayerPosition](https://github.com/gbegreg/GBE3D/wiki/TGBEPlayerPosition)
 * [TGBESphereExtend](https://github.com/gbegreg/GBE3D/wiki/TGBESphereExtend)
+* [TGBETerrain](https://github.com/gbegreg/GBE3D/wiki/TGBETerrain)
 * [TGBETimeLine](https://github.com/gbegreg/GBE3D/wiki/TGBETimeLine)
 * [TGBEViewport3D](https://github.com/gbegreg/GBE3D/wiki/TGBEViewport3D)
 * [uGBEImageUtils.pas](https://github.com/gbegreg/GBE3D/wiki/Unit%C3%A9-uGBEImageUtils.pas)
