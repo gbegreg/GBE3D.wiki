@@ -1,7 +1,7 @@
 # Unité uGBEPathFinder.pas
 
 Cette unité implémente l'algorithme A* de recherche de chemin entre un point de départ et un point d'arrivée.<br>
-Vous trouverez un exemple complet d'utilisation sur [sur mon site](http://gbesoft.fr/devdivers.php#pathfinder).
+Vous trouverez un exemple d'utilisation avec la démo **PathFinder** fournie.
 
 # TGBENoeud
 
