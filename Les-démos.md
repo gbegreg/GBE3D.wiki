@@ -74,9 +74,8 @@ Cette démo montre l'utilisation de la méthode MultiTexturing qui permet de gé
 
 # PathFinder
 
-Cette démo montre l'utilisation de l'unité uGBEPathFinder.pas qui implémente l'algorithme A* pour trouver le chemin le plus court entre un point de départ et un point d'arrivée.
-
-![Démo Grass](https://github.com/gbegreg/GBE3D/blob/master/img/pathfinder.png)
+Cette démo montre l'utilisation de l'unité uGBEPathFinder.pas qui implémente l'algorithme A* pour trouver le chemin le plus court entre un point de départ et un point d'arrivée.<br>
+[![Path finder](http://img.youtube.com/vi/Z7bd9qDlEFM/0.jpg)](https://www.youtube.com/watch?v=Z7bd9qDlEFM)
 
 # SphereExtend
 
